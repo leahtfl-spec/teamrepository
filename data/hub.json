@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T12:46:11.580Z",
+  "updatedAt": "2026-12-02T12:47:24.667Z",
   "brand": {
     "name": "InnerBoard",
     "tagline": "The practice of becoming you."
@@ -1853,6 +1853,17 @@
       "owner": "clint",
       "status": "idea",
       "link": ""
+    },
+    {
+      "id": "c-r-2026-12-15",
+      "date": "2026-12-15",
+      "channel": "Instagram/TikTok",
+      "pillar": "Behind the scenes",
+      "format": "Reel",
+      "title": "One Tuesday, seven reps: a Recording Block in 30 seconds",
+      "owner": "clint",
+      "status": "idea",
+      "link": ""
     }
   ],
   "metrics": [
@@ -3250,6 +3261,79 @@
       ],
       "added": [
         "c-r-2026-12-14"
+      ],
+      "reminded": []
+    },
+    {
+      "id": "b-2026-12-02",
+      "date": "2026-12-02",
+      "summary": "Day two of Gift a Year: nothing new was ticked in the command center, so the board still shows Michelle 17, Leah 15, Abra 12, Clint 10 and Logan 7 overdue, now including yesterday's Gift a Year launch, Recording Block, team-in-the-gear and account-list items. Due this week: Clint's Rep of the Day schedule and Michelle's first hat batch on Thursday, then Leah's first Friday live in the Rep of the Day group plus Michelle's scorecard and spotlight and Logan's app check on Friday. Email check and reminders were skipped because Gmail isn't connected (ninth day; Leah needs to sign in again in the claude.ai connector settings). I added 1 post idea for Dec 15.",
+      "done": [],
+      "overdue": [
+        "t-mw-01",
+        "t-gb-04",
+        "t-p0-04",
+        "t-mw-02",
+        "t-mw-03",
+        "t-sc-02",
+        "t-p1-02",
+        "t-p1-04",
+        "t-wk-2026-11-16-community",
+        "t-wk-2026-11-16-scorecard",
+        "t-p1-06",
+        "t-ms-01",
+        "t-wk-2026-11-23-community",
+        "t-wk-2026-11-23-scorecard",
+        "t-p1-10",
+        "t-mw-05",
+        "t-mw-04",
+        "t-p0-01",
+        "t-ld-01",
+        "t-p0-08",
+        "t-sc-03",
+        "t-gb-01",
+        "t-gb-03",
+        "t-gtm-02",
+        "t-gtm-01",
+        "t-gtm-03",
+        "t-gb-02",
+        "t-p1-01",
+        "t-wk-2026-11-16-record",
+        "t-wk-2026-11-23-record",
+        "t-gb-07",
+        "t-wk-2026-11-30-record",
+        "t-p0-05",
+        "t-sc-01",
+        "t-sp-01",
+        "t-sp-03",
+        "t-sp-02",
+        "t-sp-05",
+        "t-p1-03",
+        "t-p1-08",
+        "t-p1-07",
+        "t-gtm-05",
+        "t-gtm-04",
+        "t-p2-01",
+        "t-p0-06",
+        "t-sp-04",
+        "t-wk-2026-11-16-app",
+        "t-gb-05",
+        "t-wk-2026-11-23-app",
+        "t-gtm-06",
+        "t-gb-06",
+        "t-p0-07",
+        "t-cw-01",
+        "t-wk-2026-11-16-reps",
+        "t-p1-05",
+        "t-cw-02",
+        "t-cw-03",
+        "t-p1-09",
+        "t-wk-2026-11-23-reps",
+        "t-cw-04",
+        "t-p2-02"
+      ],
+      "added": [
+        "c-r-2026-12-15"
       ],
       "reminded": []
     }
