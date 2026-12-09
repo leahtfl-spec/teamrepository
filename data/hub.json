@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T12:46:14.928Z",
+  "updatedAt": "2026-12-09T12:46:55.654Z",
   "brand": {
     "name": "InnerBoard",
     "tagline": "The practice of becoming you."
@@ -197,7 +197,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p0-05",
@@ -210,7 +210,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p0-06",
@@ -223,7 +223,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p0-07",
@@ -236,7 +236,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p0-08",
@@ -275,7 +275,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p1-03",
@@ -288,7 +288,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p1-04",
@@ -301,7 +301,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p1-05",
@@ -314,7 +314,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p1-06",
@@ -327,7 +327,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p1-07",
@@ -340,7 +340,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p1-08",
@@ -353,7 +353,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p1-09",
@@ -366,7 +366,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p1-10",
@@ -379,7 +379,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p2-01",
@@ -392,7 +392,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p2-02",
@@ -405,7 +405,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p2-03",
@@ -418,7 +418,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-p2-04",
@@ -600,7 +600,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-mw-02",
@@ -613,7 +613,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-mw-03",
@@ -626,7 +626,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-mw-04",
@@ -639,7 +639,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-mw-05",
@@ -652,7 +652,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-mw-06",
@@ -691,7 +691,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": null
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-ms-02",
@@ -756,7 +756,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-sp-02",
@@ -769,7 +769,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-sp-03",
@@ -782,7 +782,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-sp-04",
@@ -795,7 +795,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-sp-05",
@@ -808,7 +808,7 @@
       "createdAt": "2026-11-10T02:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23"
+      "lastRemindedAt": "2026-12-09"
     },
     {
       "id": "t-ab-01",
@@ -871,7 +871,7 @@
       "phase": "Clint · Wins",
       "notes": "With Michelle: content direction, campaigns and monthly priorities. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23",
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -884,7 +884,7 @@
       "phase": "Clint · Wins",
       "notes": "Top posts, topics, hooks and formats, compared by platform. Then every Friday. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23",
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -897,7 +897,7 @@
       "phase": "Clint · Wins",
       "notes": "Repurpose existing episodes and link each Short to its full episode. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -910,7 +910,7 @@
       "phase": "Clint · Wins",
       "notes": "With Abra: her ideas, preferences and a sustainable posting rhythm. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -1014,7 +1014,7 @@
       "phase": "Support for Clint",
       "notes": "LR accounts may need Leah. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23",
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -1027,7 +1027,7 @@
       "phase": "Support for Clint",
       "notes": "With Logan. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23",
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -1092,7 +1092,7 @@
       "phase": "Go-to-market",
       "notes": "One name per thing. Include the account map: LR, IB, Practice and Abra, who each is for and where it sends people. With Clint.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -1105,7 +1105,7 @@
       "phase": "Go-to-market",
       "notes": "Short link or QR to a Start Practice page, a GHL tag per room, a 3-message follow-up. With Michelle.\nExtend it to coaches and IOS leaders: a Start Practice link with its own tag for each, so their people count toward the 1,000 this year.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -1118,7 +1118,7 @@
       "phase": "Go-to-market",
       "notes": "GHL source tags plus \"How did you hear about Practice?\" at sign-up. With Michelle.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -1170,7 +1170,7 @@
       "phase": "Going big",
       "notes": "With Logan, for Leah to confirm Nov 16. Example: at least one rep in the Practice app that week. Also: does practice through INQ coaches and InnerBoard OS organizations count toward the 1,000? From Library → What it takes to go big.",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23",
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:30:00.000Z",
       "createdBy": "routine"
     },
@@ -1183,7 +1183,7 @@
       "phase": "Going big",
       "notes": "For each feature the plan assumes (premium, annual billing, gift codes, the hat marker, welcome-back trigger to GHL, streaks, notifications, \"How did you hear about Practice?\", usage export): works / GHL workaround / needs a developer / not possible. Add an upload checklist so someone can cover you. From Library → What it takes to go big.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:30:00.000Z",
       "createdBy": "routine"
     },
@@ -1196,7 +1196,7 @@
       "phase": "Going big",
       "notes": "App, GHL, website, socials, YouTube, Skool, email. Plan to move to company-owned logins. Keep passwords in a password manager, never in the command center. From Library → What it takes to go big.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdAt": "2026-11-10T04:30:00.000Z",
       "createdBy": "routine"
     },
@@ -1261,7 +1261,7 @@
       "phase": "Weekly",
       "notes": "",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23",
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-16T12:46:40.448Z"
     },
@@ -1274,7 +1274,7 @@
       "phase": "Weekly",
       "notes": "Fill this week's row on Numbers before Monday's team meeting.",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23",
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-16T12:46:40.448Z"
     },
@@ -1287,7 +1287,7 @@
       "phase": "Weekly",
       "notes": "Spotlight one member in the app or the Labs.",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23",
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-16T12:46:40.448Z"
     },
@@ -1300,7 +1300,7 @@
       "phase": "Weekly",
       "notes": "Upload new Reps and audio, fix open issues, send app numbers to Michelle.",
       "doneAt": null,
-      "lastRemindedAt": "2026-11-23",
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-16T12:46:40.448Z"
     },
@@ -1326,7 +1326,7 @@
       "phase": "Weekly",
       "notes": "",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-23T12:47:01.935Z"
     },
@@ -1339,7 +1339,7 @@
       "phase": "Weekly",
       "notes": "Fill this week's row on Numbers before Monday's team meeting.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-23T12:47:01.935Z"
     },
@@ -1352,7 +1352,7 @@
       "phase": "Weekly",
       "notes": "Spotlight one member in the app or the Labs.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-23T12:47:01.935Z"
     },
@@ -1365,7 +1365,7 @@
       "phase": "Weekly",
       "notes": "Upload new Reps and audio, fix open issues, send app numbers to Michelle.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-23T12:47:01.935Z"
     },
@@ -1391,7 +1391,7 @@
       "phase": "Weekly",
       "notes": "",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-30T12:47:00.157Z"
     },
@@ -1404,7 +1404,7 @@
       "phase": "Weekly",
       "notes": "Fill this week's row on Numbers before Monday's team meeting.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-30T12:47:00.157Z"
     },
@@ -1417,7 +1417,7 @@
       "phase": "Weekly",
       "notes": "Spotlight one member in the app or the Labs.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-30T12:47:00.157Z"
     },
@@ -1430,7 +1430,7 @@
       "phase": "Weekly",
       "notes": "Upload new Reps and audio, fix open issues, send app numbers to Michelle.",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-09",
       "createdBy": "routine",
       "createdAt": "2026-11-30T12:47:00.157Z"
     },
@@ -1992,6 +1992,17 @@
       "pillar": "Education",
       "format": "Carousel",
       "title": "The shortest day of the year: a 4-minute rep for low light",
+      "owner": "clint",
+      "status": "idea",
+      "link": ""
+    },
+    {
+      "id": "c-r-2026-12-22",
+      "date": "2026-12-22",
+      "channel": "Instagram/TikTok",
+      "pillar": "Behind the scenes",
+      "format": "Reel",
+      "title": "Team in the gear: our favorite InnerBoard moment of 2026",
       "owner": "clint",
       "status": "idea",
       "link": ""
@@ -3966,6 +3977,91 @@
         "c-r-2026-12-21"
       ],
       "reminded": []
+    },
+    {
+      "id": "b-2026-12-09",
+      "date": "2026-12-09",
+      "summary": "Gmail is connected again after 15 days. No team replies came in over the last 3 days, and nothing new was ticked in the command center, so yesterday's Recording Block joined the overdue list: Michelle 20, Leah 17, Abra 12, Clint 11 and Logan 8. I refreshed the four unsent check-in drafts in Leah's Gmail (Abra, Michelle, Clint and Logan) with each person's current overdue list; they go out only when Leah sends them. Due this week: Clint's social profile audit and YouTube refresh today and his Rep of the Day schedule tomorrow, then Michelle's scorecard and spotlight and Logan's app check on Friday, ahead of the Dec 15 masterclass. I added 1 post idea for Dec 22.",
+      "done": [],
+      "overdue": [
+        "t-mw-01",
+        "t-gb-04",
+        "t-p0-04",
+        "t-mw-02",
+        "t-mw-03",
+        "t-sc-02",
+        "t-p1-02",
+        "t-p1-04",
+        "t-wk-2026-11-16-community",
+        "t-wk-2026-11-16-scorecard",
+        "t-p1-06",
+        "t-ms-01",
+        "t-wk-2026-11-23-community",
+        "t-wk-2026-11-23-scorecard",
+        "t-p1-10",
+        "t-mw-05",
+        "t-mw-04",
+        "t-p2-03",
+        "t-wk-2026-11-30-community",
+        "t-wk-2026-11-30-scorecard",
+        "t-p0-01",
+        "t-ld-01",
+        "t-p0-08",
+        "t-sc-03",
+        "t-gb-01",
+        "t-gb-03",
+        "t-gtm-02",
+        "t-gtm-01",
+        "t-gtm-03",
+        "t-gb-02",
+        "t-p1-01",
+        "t-wk-2026-11-16-record",
+        "t-wk-2026-11-23-record",
+        "t-gb-07",
+        "t-wk-2026-11-30-record",
+        "t-p2-04",
+        "t-wk-2026-12-07-record",
+        "t-p0-05",
+        "t-sc-01",
+        "t-sp-01",
+        "t-sp-03",
+        "t-sp-02",
+        "t-sp-05",
+        "t-p1-03",
+        "t-p1-08",
+        "t-p1-07",
+        "t-gtm-05",
+        "t-gtm-04",
+        "t-p2-01",
+        "t-p0-06",
+        "t-sp-04",
+        "t-wk-2026-11-16-app",
+        "t-gb-05",
+        "t-wk-2026-11-23-app",
+        "t-gtm-06",
+        "t-gb-06",
+        "t-wk-2026-11-30-app",
+        "t-p0-07",
+        "t-cw-01",
+        "t-wk-2026-11-16-reps",
+        "t-p1-05",
+        "t-cw-02",
+        "t-cw-03",
+        "t-p1-09",
+        "t-wk-2026-11-23-reps",
+        "t-cw-04",
+        "t-p2-02",
+        "t-wk-2026-11-30-reps"
+      ],
+      "added": [
+        "c-r-2026-12-22"
+      ],
+      "reminded": [
+        "abra",
+        "michelle",
+        "clint",
+        "logan"
+      ]
     }
   ],
   "rhythm": [
