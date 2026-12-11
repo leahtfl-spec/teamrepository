@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:46:31.080Z",
+  "updatedAt": "2026-12-11T12:46:09.316Z",
   "brand": {
     "name": "InnerBoard",
     "tagline": "The practice of becoming you."
@@ -236,7 +236,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10"
+      "lastRemindedAt": "2026-12-11"
     },
     {
       "id": "t-p0-08",
@@ -314,7 +314,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10"
+      "lastRemindedAt": "2026-12-11"
     },
     {
       "id": "t-p1-06",
@@ -366,7 +366,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10"
+      "lastRemindedAt": "2026-12-11"
     },
     {
       "id": "t-p1-10",
@@ -405,7 +405,7 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "createdBy": "routine",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10"
+      "lastRemindedAt": "2026-12-11"
     },
     {
       "id": "t-p2-03",
@@ -871,7 +871,7 @@
       "phase": "Clint · Wins",
       "notes": "With Michelle: content direction, campaigns and monthly priorities. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10",
+      "lastRemindedAt": "2026-12-11",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -884,7 +884,7 @@
       "phase": "Clint · Wins",
       "notes": "Top posts, topics, hooks and formats, compared by platform. Then every Friday. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10",
+      "lastRemindedAt": "2026-12-11",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -897,7 +897,7 @@
       "phase": "Clint · Wins",
       "notes": "Repurpose existing episodes and link each Short to its full episode. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10",
+      "lastRemindedAt": "2026-12-11",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -910,7 +910,7 @@
       "phase": "Clint · Wins",
       "notes": "With Abra: her ideas, preferences and a sustainable posting rhythm. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10",
+      "lastRemindedAt": "2026-12-11",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -923,7 +923,7 @@
       "phase": "Clint · Wins",
       "notes": "Profiles, bios, branding and keywords, consistent and optimized for each audience. Target: within the first month. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10",
+      "lastRemindedAt": "2026-12-11",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -936,7 +936,7 @@
       "phase": "Clint · Wins",
       "notes": "Branding, thumbnails, titles, descriptions and organization. Michelle partners (her YouTube stretch win). Target: within the first month. Dates are starting suggestions.",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10",
+      "lastRemindedAt": "2026-12-11",
       "createdAt": "2026-11-10T04:00:00.000Z",
       "createdBy": "routine"
     },
@@ -1261,7 +1261,7 @@
       "phase": "Weekly",
       "notes": "",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10",
+      "lastRemindedAt": "2026-12-11",
       "createdBy": "routine",
       "createdAt": "2026-11-16T12:46:40.448Z"
     },
@@ -1326,7 +1326,7 @@
       "phase": "Weekly",
       "notes": "",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10",
+      "lastRemindedAt": "2026-12-11",
       "createdBy": "routine",
       "createdAt": "2026-11-23T12:47:01.935Z"
     },
@@ -1391,7 +1391,7 @@
       "phase": "Weekly",
       "notes": "",
       "doneAt": null,
-      "lastRemindedAt": "2026-12-10",
+      "lastRemindedAt": "2026-12-11",
       "createdBy": "routine",
       "createdAt": "2026-11-30T12:47:00.157Z"
     },
@@ -1456,7 +1456,7 @@
       "phase": "Weekly",
       "notes": "",
       "doneAt": null,
-      "lastRemindedAt": null,
+      "lastRemindedAt": "2026-12-11",
       "createdBy": "routine",
       "createdAt": "2026-12-07T12:46:53.293Z"
     },
@@ -2014,6 +2014,17 @@
       "pillar": "Masterclass clips",
       "format": "Reel",
       "title": "From the December masterclass: one rep for Christmas week",
+      "owner": "clint",
+      "status": "idea",
+      "link": ""
+    },
+    {
+      "id": "c-r-2026-12-24",
+      "date": "2026-12-24",
+      "channel": "Instagram/TikTok",
+      "pillar": "Masterclass clips",
+      "format": "Reel",
+      "title": "A Christmas Eve rep from Leah: slow down for one breath",
       "owner": "clint",
       "status": "idea",
       "link": ""
@@ -4153,6 +4164,91 @@
       ],
       "added": [
         "c-r-2026-12-23"
+      ],
+      "reminded": [
+        "clint"
+      ]
+    },
+    {
+      "id": "b-2026-12-11",
+      "date": "2026-12-11",
+      "summary": "No team replies came in and nothing new was ticked in the command center, so Clint's Rep of the Day schedule joined the overdue list: Michelle 20, Leah 17, Clint 14, Abra 12 and Logan 8. The four check-in drafts from Dec 9 are still unsent in Leah's Gmail; I added Clint's new item to his draft and left the others as they were. Due today: Michelle's scorecard and member spotlight and Logan's weekly app check, with the December masterclass on Tuesday. I added 1 post idea for Dec 24.",
+      "done": [],
+      "overdue": [
+        "t-mw-01",
+        "t-gb-04",
+        "t-p0-04",
+        "t-mw-02",
+        "t-mw-03",
+        "t-sc-02",
+        "t-p1-02",
+        "t-p1-04",
+        "t-wk-2026-11-16-community",
+        "t-wk-2026-11-16-scorecard",
+        "t-p1-06",
+        "t-ms-01",
+        "t-wk-2026-11-23-community",
+        "t-wk-2026-11-23-scorecard",
+        "t-p1-10",
+        "t-mw-05",
+        "t-mw-04",
+        "t-p2-03",
+        "t-wk-2026-11-30-community",
+        "t-wk-2026-11-30-scorecard",
+        "t-p0-01",
+        "t-ld-01",
+        "t-p0-08",
+        "t-sc-03",
+        "t-gb-01",
+        "t-gb-03",
+        "t-gtm-02",
+        "t-gtm-01",
+        "t-gtm-03",
+        "t-gb-02",
+        "t-p1-01",
+        "t-wk-2026-11-16-record",
+        "t-wk-2026-11-23-record",
+        "t-gb-07",
+        "t-wk-2026-11-30-record",
+        "t-p2-04",
+        "t-wk-2026-12-07-record",
+        "t-p0-05",
+        "t-sc-01",
+        "t-sp-01",
+        "t-sp-03",
+        "t-sp-02",
+        "t-sp-05",
+        "t-p1-03",
+        "t-p1-08",
+        "t-p1-07",
+        "t-gtm-05",
+        "t-gtm-04",
+        "t-p2-01",
+        "t-p0-06",
+        "t-sp-04",
+        "t-wk-2026-11-16-app",
+        "t-gb-05",
+        "t-wk-2026-11-23-app",
+        "t-gtm-06",
+        "t-gb-06",
+        "t-wk-2026-11-30-app",
+        "t-p0-07",
+        "t-cw-01",
+        "t-wk-2026-11-16-reps",
+        "t-p1-05",
+        "t-cw-02",
+        "t-cw-03",
+        "t-p1-09",
+        "t-wk-2026-11-23-reps",
+        "t-cw-04",
+        "t-p2-02",
+        "t-wk-2026-11-30-reps",
+        "t-cw-05",
+        "t-cw-06",
+        "t-wk-2026-12-07-reps"
+      ],
+      "added": [
+        "c-r-2026-12-24"
       ],
       "reminded": [
         "clint"
